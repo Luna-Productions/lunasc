@@ -1,5 +1,5 @@
 # lunasc
-Luna Script under construction..... 
+Luna Script construction paused.  
 
 # message 
 The repository will be rebuilt on top of the moonLn repository:
