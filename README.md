@@ -1,4 +1,6 @@
 # lunasc
+off 
+# Lunasc - status
 Luna Script construction paused.  
 
 # message 
