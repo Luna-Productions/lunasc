@@ -5,7 +5,7 @@
 | Status | **Proposal. Not approved. No implementation exists.** |
 | Scope | Internal compiler architecture and interfaces for Luna Script |
 | Audience | Luna Script project owner, compiler engineers, derivative-language authors |
-| Runtime evidence | `g3stavo73/MoonLn-Runtime` at commit `38bb240`, inspected read-only |
+| Runtime evidence | `Luna-Productions/MoonLn-Runtime` at commit `38bb240`, inspected read-only |
 | Supersedes | Nothing |
 
 This directory is the architecture baseline for the Luna Script compiler. It is

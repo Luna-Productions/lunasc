@@ -4,7 +4,7 @@ This document is the evidence base for every runtime-related decision in the
 proposal. It distinguishes what is **implemented and tested today** from what is
 **documented but not implemented**, and it states what the compiler may rely on.
 
-**Evidence source.** `g3stavo73/MoonLn-Runtime`, commit
+**Evidence source.** `Luna-Productions/MoonLn-Runtime`, commit
 `38bb240ab27fc909cc0662166daf81ce47971ed8` (2026-11-30), cloned read-only. The
 project's `md` directory referenced in the brief does not exist in this workspace;
 the upstream repository was inspected instead. MoonLn was not modified.
